@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0F1115" />
+    <meta
+      name="description"
+      content="Una simulación ilustrativa para explorar cómo distintas decisiones políticas pueden mover el coeficiente de Gini."
+    />
+    <title>El Juego del Gini</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="gini-header" aria-label="Estado actual de la simulación">
+        <div class="header-inner">
+          <a class="wordmark" href="#inicio" aria-label="El Juego del Gini — volver al inicio">
+            <span class="wordmark-mark" aria-hidden="true">/</span>
+            <span>EL JUEGO<br />DEL GINI</span>
+          </a>
+
+          <div class="header-status">
+            <div class="status-kicker">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="status-label">SIMULACIÓN ACTIVA</span>
+            </div>
+            <div class="gini-readout" aria-live="polite">
+              <span class="gini-readout-label">GINI ACTUAL</span>
+              <strong id="gini-value">0,54</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="meter-wrap">
+          <div
+            class="gini-meter"
+            id="gini-meter"
+            role="img"
+            aria-label="Coeficiente de Gini actual: 0,54. La escala va de 0 a 1."
+          >
+            <div class="meter-track">
+              <div class="meter-fill" id="meter-fill"></div>
+              <div class="meter-change" id="meter-change" aria-hidden="true"></div>
+              <div class="meter-baseline" aria-hidden="true"><span>inicio</span></div>
+              <div class="meter-current-marker" id="meter-current-marker" aria-hidden="true"></div>
+            </div>
+            <div class="meter-scale" aria-hidden="true">
+              <span>0 · igualdad total</span>
+              <span>1 · todo en uno</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+    </div>
+
+    <noscript>
+      <div class="noscript-message">
+        Este sitio necesita JavaScript para ejecutar la simulación.
+      </div>
+    </noscript>
+  </body>
+</html>
